@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6ta Asistencia técnica para ILSP de CEBA focalizados: Matriz de Decisiones Técnicas según las Trayectorias Lingüísticas de los estudiantes sordos</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f7fafc;
+        }
+        h1 {
+            color: #1a365d;
+            border-bottom: 2px solid #1a365d;
+            padding-bottom: 10px;
+            font-size: 22px;
+            font-weight: 700;
+        }
+        p {
+            color: #4a5568;
+            font-size: 15px;
+        }
+        .selector-container {
+            background: #fff;
+            padding: 20px;
+            border-radius: 6px;
+            border: 1px solid #e2e8f0;
+            margin-bottom: 20px;
+        }
+        label {
+            font-weight: 600;
+            display: block;
+            margin-bottom: 8px;
+            color: #2d3748;
+        }
+        select {
+            width: 100%;
+            padding: 10px;
+            border-radius: 4px;
+            border: 1px solid #cbd5e0;
+            font-size: 15px;
+            background-color: #fff;
+        }
+        .matrix-card {
+            display: none;
+            background: white;
+            padding: 25px;
+            border-radius: 6px;
+            border: 1px solid #e2e8f0;
+            margin-bottom: 20px;
+            animation: fadeIn 0.3s ease;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        .matrix-title {
+            color: #2b6cb0;
+            margin-top: 0;
+            font-size: 18px;
+            font-weight: 700;
+            border-bottom: 1px solid #e2e8f0;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+        }
+        .section-block {
+            margin-bottom: 15px;
+        }
+        .section-title {
+            font-weight: 700;
+            color: #2d3748;
+            margin-bottom: 5px;
+            font-size: 13px;
+            letter-spacing: 0.5px;
+        }
+        ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 6px;
+            font-size: 14px;
+        }
+        .framework-box {
+            background: #f8fafc;
+            border-left: 3px solid #cbd5e0;
+            padding: 12px;
+            font-size: 13px;
+            color: #4a5568;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>6ta Asistencia técnica para ILSP de CEBA focalizados: Matriz de Decisiones Técnicas según las Trayectorias Lingüísticas de los estudiantes sordos</h1>
+    <p>Seleccione el perfil socio-lingüístico del estudiante sordo para determinar la pertinencia de las estrategias de interpretación y el uso de la depiction:</p>
+
+    <div class="selector-container">
+        <label for="perfilSordo">Perfil del estudiante sordo:</label>
+        <select id="perfilSordo" onchange="mostrarEstrategia()">
+            <option value="">-- Seleccione una trayectoria --</option>
+            <option value="temprana">Exposición temprana a la LSP</option>
+            <option value="tardia">Exposición tardía a la LSP</option>
+            <option value="oralista">Predominio oralista</option>
+            <option value="mixtos">Sistemas mixtos</option>
+            <option value="privacion">Privación lingüística</option>
+            <option value="heterogeneos">Grupos heterogéneos (Diferentes trayectorias en el aula)</option>
+        </select>
+    </div>
+
+    <!-- 1. EXPOSICIÓN TEMPRANA A LA LSP -->
+    <div id="temprana" class="matrix-card">
+        <div class="matrix-title">Perfil: Exposición temprana a la LSP</div>
+        <div class="section-block">
+            <div class="section-title">ACCIONES DE INTERPRETACIÓN:</div>
+            <ul>
+                <li>Priorizar el uso del léxico formal estandarizado y estructuras gramaticales consolidadas en LSP.</li>
+                <li>Incorporar la depiction lingüística integrada (acción construida y clasificadores) de forma fluida y natural dentro del discurso, sin necesidad de des-esquematizar la lengua.</li>
+                <li>Utilizar la dactilología principalmente para nombres propios, siglas o términos técnicos específicos del español escrito.</li>
+            </ul>
+        </div>
+        <div class="framework-box">
+            <strong>Sustento del procesamiento:</strong> Al contar con una L1 sólida y natural desde la primera infancia, el estudiante posee el andamiaje cognitivo necesario para procesar el español escrito como L2 por transferencia visosemántica directa (Figueroa & Lissi, 2005).
+        </div>
+    </div>
+
+    <!-- 2. EXPOSICIÓN TARDÍA A LA LSP -->
+    <div id="tardia" class="matrix-card">
+        <div class="matrix-title">Perfil: Exposición tardía a la LSP</div>
+        <div class="section-block">
+            <div class="section-title">ACCIONES DE INTERPRETACIÓN:</div>
+            <ul>
+                <li>Evitar el uso exclusivo de señas abstractas o léxico técnico que el estudiante no haya incorporado aún en su inventario lingüístico.</li>
+                <li>Desplegar estrategias de depiction de apoyo para clarificar relaciones sintácticas complejas o conceptos técnicos, sirviendo como refuerzo explicativo.</li>
+                <li>Monitorear la comprensión de señas de diccionario mediante el uso simultáneo de anclajes espaciales (space depiction).</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- 3. PREDOMINIO ORALISTA -->
+    <div id="oralista" class="matrix-card">
+        <div class="matrix-title">Perfil: Predominio oralista</div>
+        <div class="section-block">
+            <div class="section-title">ACCIONES DE INTERPRETACIÓN:</div>
+            <ul>
+                <li>Mantener una articulación labiofacial clara y visible que sirva de apoyo directo a la interpretación gestual/léxica.</li>
+                <li>Utilizar la dactilología y el apoyo visual del español escrito como puentes ortográficos complementarios.</li>
+                <li>Equilibrar el uso de señas de la LSP con recursos de depiction que hagan evidentes los conceptos abstractos expresados en la modalidad oral/escrita.</li>
+            </ul>
+        </div>
+        <div class="framework-box">
+            <strong>Sustento del procesamiento:</strong> La lectura labiofacial y los códigos cinestésicos forman parte de la reconfiguración de la conciencia fonológica en contextos donde no opera la vía auditiva (Figueroa & Lissi, 2005).
+        </div>
+    </div>
+
+    <!-- 4. SISTEMAS MIXTOS -->
+    <div id="mixtos" class="matrix-card">
+        <div class="matrix-title">Perfil: Sistemas mixtos</div>
+        <div class="section-block">
+            <div class="section-title">ACCIONES DE INTERPRETACIÓN:</div>
+            <ul>
+                <li>Identificar y respetar las variantes y el uso de señas caseras (homesign) o códigos propios del estudiante, integrándolos temporalmente para asegurar el canal comunicativo.</li>
+                <li>Utilizar la object depiction y la space depiction para mediar entre las señas formales de la LSP y las estructuras no convencionales que maneja el estudiante.</li>
+                <li>Transitar de forma progresiva hacia el léxico normado mediante el andamiaje visual explícito.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- 5. PRIVACIÓN LINGÜÍSTICA -->
+    <div id="privacion" class="matrix-card">
+        <div class="matrix-title">Perfil: Privación lingüística</div>
+        <div class="section-block">
+            <div class="section-title">ACCIONES DE INTERPRETACIÓN:</div>
+            <ul>
+                <li>Des-esquematizar por completo la lengua formal; el uso aislado de señas de diccionario o traducción literal palabra-por-seña resulta ineficaz.</li>
+                <li>Priorizar de forma absoluta la depiction: uso extendido de acción construida (action depiction) para definir agentes y acciones, y clasificadores (object depiction) para delimitar las propiedades físicas de los referentes.</li>
+                <li>Establecer anclas visuales consistentes en el espacio tridimensional para estructurar secuencias lógicas de causa y efecto.</li>
+                <li>Coordinar, de ser posible en el entorno, con un intérprete sordo (CDI) para procesos complejos de re-enunciación de alta iconicidad.</li>
+            </ul>
+        </div>
+        <div class="framework-box">
+            <strong>Sustento del procesamiento:</strong> La privación lingüística altera el desarrollo lingüístico y neurológico (Humphries et al., 2016). La mediación lingüística debe prescindir de los símbolos arbitrarios y operar desde la iconicidad y la analogía espacial del macro-dominio de la depiction.
+        </div>
+    </div>
+
+    <!-- 6. GRUPOS HETEROGÉNEOS -->
+    <div id="heterogeneos" class="matrix-card">
+        <div class="matrix-title">Perfil: Grupos heterogéneos (Diversas trayectorias en el aula)</div>
+        <div class="section-block">
+            <div class="section-title">ACCIONES DE INTERPRETACIÓN:</div>
+            <ul>
+                <li>Diseñar una estrategia de interpretación multinivel que combine el léxico formalizado (para estudiantes con exposición temprana) con capas consecutivas de depiction explicativa (para estudiantes disfluentes o con exposición tardía).</li>
+                <li>Establecer referencias en el espacio (space depiction) sumamente marcadas y fijas en el entorno tridimensional, asegurando que sirvan como mapa conceptual común para toda el aula.</li>
+                <li>Utilizar periodos de transiciones claras en el discurso interpretado, alternando entre la estructura formalizada de la LSP y el desglose visual mediante clasificadores.</li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        function mostrarEstrategia() {
+            var tarjetas = document.getElementsByClassName('matrix-card');
+            for (var i = 0; i < tarjetas.length; i++) {
+                tarjetas[i].style.display = 'none';
+            }
+            
+            var seleccion = document.getElementById('perfilSordo').value;
+            if (seleccion) {
+                document.getElementById(seleccion).style.display = 'block';
+            }
+        }
+    </script>
+
+</body>
+</html>
