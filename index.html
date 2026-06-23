@@ -13,6 +13,7 @@
             margin: 0 auto;
             padding: 20px;
             background-color: #f7fafc;
+            scroll-behavior: smooth; /* Permite un deslizamiento suave al hacer clic */
         }
         h1 {
             color: #1a365d;
@@ -94,6 +95,64 @@
             color: #4a5568;
             margin-top: 20px;
         }
+        
+        /* Enlaces del glosario dentro del texto */
+        .term-link {
+            color: #2b6cb0;
+            text-decoration: none;
+            border-bottom: 1px dashed #2b6cb0;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .term-link:hover {
+            color: #1a365d;
+            border-bottom-style: solid;
+        }
+
+        /* Estilos del Glosario Desplegable */
+        .glossary-container {
+            margin-top: 40px;
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            border-radius: 6px;
+        }
+        summary {
+            padding: 15px 20px;
+            font-weight: 700;
+            color: #1a365d;
+            font-size: 16px;
+            cursor: pointer;
+            user-select: none;
+            outline: none;
+        }
+        summary:hover {
+            background-color: #f8fafc;
+        }
+        .glossary-content {
+            padding: 10px 20px 20px 20px;
+            border-top: 1px solid #e2e8f0;
+        }
+        .glossary-item {
+            margin-bottom: 16px;
+            font-size: 14px;
+            padding: 6px;
+            border-radius: 4px;
+            transition: background-color 0.5s ease;
+        }
+        .glossary-item:last-child {
+            margin-bottom: 0;
+        }
+        .glossary-term {
+            font-weight: 700;
+            color: #2b6cb0;
+        }
+
+        /* Efecto de resalto cuando se redirecciona al término */
+        .highlight-term {
+            background-color: #ebf8ff;
+            border-left: 3px solid #3182ce;
+            padding-left: 3px;
+        }
     </style>
 </head>
 <body>
@@ -121,8 +180,8 @@
             <div class="section-title">ACCIONES DE INTERPRETACIÓN:</div>
             <ul>
                 <li>Priorizar el uso del léxico formal estandarizado y estructuras gramaticales consolidadas en LSP.</li>
-                <li>Incorporar la depiction lingüística integrada (acción construida y clasificadores) de forma fluida y natural dentro del discurso, sin necesidad de des-esquematizar la lengua.</li>
-                <li>Utilizar la dactilología principalmente para nombres propios, siglas o términos técnicos específicos del español escrito.</li>
+                <li>Incorporar la <a class="term-link" onclick="irAlTermino('g-depiction')">depiction</a> lingüística integrada (<a class="term-link" onclick="irAlTermino('g-accion')">acción construida</a> y <a class="term-link" onclick="irAlTermino('g-clasificadores')">clasificadores</a>) de forma fluida y natural dentro del discurso, sin necesidad de des-esquematizar la lengua.</li>
+                <li>Utilizar la <a class="term-link" onclick="irAlTermino('g-dactilologia')">dactilología</a> principalmente para nombres propios, siglas o términos técnicos específicos del español escrito.</li>
             </ul>
         </div>
         <div class="framework-box">
@@ -137,8 +196,8 @@
             <div class="section-title">ACCIONES DE INTERPRETACIÓN:</div>
             <ul>
                 <li>Evitar el uso exclusivo de señas abstractas o léxico técnico que el estudiante no haya incorporado aún en su inventario lingüístico.</li>
-                <li>Desplegar estrategias de depiction de apoyo para clarificar relaciones sintácticas complejas o conceptos técnicos, sirviendo como refuerzo explicativo.</li>
-                <li>Monitorear la comprensión de señas de diccionario mediante el uso simultáneo de anclajes espaciales (space depiction).</li>
+                <li>Desplegar estrategias de <a class="term-link" onclick="irAlTermino('g-depiction')">depiction</a> de apoyo para clarificar relaciones sintácticas complejas o conceptos técnicos, sirviendo como refuerzo explicativo.</li>
+                <li>Monitorear la comprensión de señas de diccionario mediante el uso simultáneo de <a class="term-link" onclick="irAlTermino('g-anclas')">anclajes espaciales (space depiction)</a>.</li>
             </ul>
         </div>
     </div>
@@ -150,8 +209,8 @@
             <div class="section-title">ACCIONES DE INTERPRETACIÓN:</div>
             <ul>
                 <li>Mantener una articulación labiofacial clara y visible que sirva de apoyo directo a la interpretación gestual/léxica.</li>
-                <li>Utilizar la dactilología y el apoyo visual del español escrito como puentes ortográficos complementarios.</li>
-                <li>Equilibrar el uso de señas de la LSP con recursos de depiction que hagan evidentes los conceptos abstractos expresados en la modalidad oral/escrita.</li>
+                <li>Utilizar la <a class="term-link" onclick="irAlTermino('g-dactilologia')">dactilología</a> y el apoyo visual del español escrito como puentes ortográficos complementarios.</li>
+                <li>Equilibrar el uso de señas de la LSP con recursos de <a class="term-link" onclick="irAlTermino('g-depiction')">depiction</a> que hagan evidentes los conceptos abstractos expresados en la modalidad oral/escrita.</li>
             </ul>
         </div>
         <div class="framework-box">
@@ -166,7 +225,7 @@
             <div class="section-title">ACCIONES DE INTERPRETACIÓN:</div>
             <ul>
                 <li>Identificar y respetar las variantes y el uso de señas caseras (homesign) o códigos propios del estudiante, integrándolos temporalmente para asegurar el canal comunicativo.</li>
-                <li>Utilizar la object depiction y la space depiction para mediar entre las señas formales de la LSP y las estructuras no convencionales que maneja el estudiante.</li>
+                <li>Utilizar la <a class="term-link" onclick="irAlTermino('g-clasificadores')">object depiction</a> y la <a class="term-link" onclick="irAlTermino('g-anclas')">space depiction</a> para mediar entre las señas formales de la LSP y las estructuras no convencionales que maneja el estudiante.</li>
                 <li>Transitar de forma progresiva hacia el léxico normado mediante el andamiaje visual explícito.</li>
             </ul>
         </div>
@@ -178,14 +237,14 @@
         <div class="section-block">
             <div class="section-title">ACCIONES DE INTERPRETACIÓN:</div>
             <ul>
-                <li>Des-esquematizar por completo la lengua formal; el uso aislado de señas de diccionario o traducción literal palabra-por-seña resulta ineficaz.</li>
-                <li>Priorizar de forma absoluta la depiction: uso extendido de acción construida (action depiction) para definir agentes y acciones, y clasificadores (object depiction) para delimitar las propiedades físicas de los referentes.</li>
-                <li>Establecer anclas visuales consistentes en el espacio tridimensional para estructurar secuencias lógicas de causa y efecto.</li>
-                <li>Coordinar, de ser posible en el entorno, con un intérprete sordo (CDI) para procesos complejos de re-enunciación de alta iconicidad.</li>
+                <li><a class="term-link" onclick="irAlTermino('g-desesquematizar')">Des-esquematizar</a> por completo la lengua formal; el uso aislado de señas de diccionario o traducción literal palabra-por-seña resulta ineficaz.</li>
+                <li>Priorizar de forma absoluta la <a class="term-link" onclick="irAlTermino('g-depiction')">depiction</a>: uso extendido de <a class="term-link" onclick="irAlTermino('g-accion')">acción construida (action depiction)</a> para definir agentes y acciones, y <a class="term-link" onclick="irAlTermino('g-clasificadores')">clasificadores (object depiction)</a> para delimitar las propiedades físicas de los referentes.</li>
+                <li>Establecer <a class="term-link" onclick="irAlTermino('g-anclas')">anclas visuales consistentes en el espacio tridimensional</a> para estructurar secuencias lógicas de causa y efecto.</li>
+                <li>Coordinar, de ser posible en el entorno, con un intérprete sordo (CDI) para procesos complejos de <a class="term-link" onclick="irAlTermino('g-reenunciacion')">re-enunciación</a> de alta iconicidad.</li>
             </ul>
         </div>
         <div class="framework-box">
-            <strong>Sustento del procesamiento:</strong> La privación lingüística altera el desarrollo lingüístico y neurológico (Humphries et al., 2016). La mediación lingüística debe prescindir de los símbolos arbitrarios y operar desde la iconicidad y la analogía espacial del macro-dominio de la depiction.
+            <strong>Sustento del procesamiento:</strong> La <a class="term-link" onclick="irAlTermino('g-privacion')">privación lingüística</a> altera el desarrollo lingüístico y neurológico (Humphries et al., 2016). La mediación lingüística debe prescindir de los símbolos arbitrarios y operar desde la iconicidad y la analogía espacial del macro-dominio de la depiction.
         </div>
     </div>
 
@@ -195,11 +254,44 @@
         <div class="section-block">
             <div class="section-title">ACCIONES DE INTERPRETACIÓN:</div>
             <ul>
-                <li>Diseñar una estrategia de interpretación multinivel que combine el léxico formalizado (para estudiantes con exposición temprana) con capas consecutivas de depiction explicativa (para estudiantes disfluentes o con exposición tardía).</li>
-                <li>Establecer referencias en el espacio (space depiction) sumamente marcadas y fijas en el entorno tridimensional, asegurando que sirvan como mapa conceptual común para toda el aula.</li>
-                <li>Utilizar periodos de transiciones claras en el discurso interpretado, alternando entre la estructura formalizada de la LSP y el desglose visual mediante clasificadores.</li>
+                <li>Diseñar una estrategia de interpretación multinivel que combine el léxico formalizado (para estudiantes con exposición temprana) con capas consecutivas de <a class="term-link" onclick="irAlTermino('g-depiction')">depiction</a> explicativa (para estudiantes disfluentes o con exposición tardía).</li>
+                <li>Establecer referencias en el espacio (<a class="term-link" onclick="irAlTermino('g-anclas')">space depiction</a>) sumamente marcadas y fijas en el entorno tridimensional, asegurando que sirvan como mapa conceptual común para toda el aula.</li>
+                <li>Utilizar periodos de transiciones claras en el discurso interpretado, alternando entre la estructura formalizada de la LSP y el desglose visual mediante <a class="term-link" onclick="irAlTermino('g-clasificadores')">clasificadores</a>.</li>
             </ul>
         </div>
+    </div>
+
+    <!-- GLOSARIO TERMINOLÓGICO INTERACTIVO -->
+    <div class="glossary-container" id="glosario-seccion">
+        <details id="glossary-details">
+            <summary>Glosario Terminológico de la Matriz</summary>
+            <div class="glossary-content">
+                <div class="glossary-item" id="g-depiction">
+                    <span class="glossary-term">Depiction:</span> Macro-dominio lingüístico de las lenguas de señas que permite representar conceptualmente eventos, estructuras, objetos o acciones en el espacio tridimensional mediante recursos analógicos e icónicos, prescindiendo del léxico formal congelado (Liddell, 2003).
+                </div>
+                <div class="glossary-item" id="g-accion">
+                    <span class="glossary-term">Acción Construida (Action Depiction):</span> Recurso lingüístico donde el intérprete utiliza su propio cuerpo, rostro, mirada y movimientos corporales para encarnar y asumir la perspectiva de un referente (persona, objeto o fuerza de la naturaleza), mostrando de manera directa sus acciones o reacciones (Metzger, 1995).
+                </div>
+                <div class="glossary-item" id="g-clasificadores">
+                    <span class="glossary-term">Clasificadores (Object Depiction):</span> Configuraciones manuales específicas que, combinadas con una ubicación y movimiento en el espacio tridimensional, representan las propiedades físicas de los referentes, tales como su tamaño, forma, contorno o la manera exacta en que son manipulados.
+                </div>
+                <div class="glossary-item" id="g-anclas">
+                    <span class="glossary-term">Anclas Visuales (Space Depiction):</span> Puntos geográficos específicos asignados y fijados consistentemente dentro del espacio de interpretación (espacio tridimensional de señado) para representar visualmente entidades, conceptos o locaciones, asegurando la coherencia sintáctica a lo largo del discurso.
+                </div>
+                <div class="glossary-item" id="g-dactilologia">
+                    <span class="glossary-term">Dactilología:</span> Sistema de representation manual de las letras del alfabeto de la lengua oral utilizado en la interpretación como puente ortográfico directo hacia el español escrito, principalmente para deletrear nombres propios, siglas o neologismos.
+                </div>
+                <div class="glossary-item" id="g-desesquematizar">
+                    <span class="glossary-term">Des-esquematizar:</span> Estrategia de traducción y mediación técnica que consiste en deconstrucir las formas sintácticas rígidas de la lengua formalizada para reorganizar el mensaje bajo esquemas viso-espaciales analógicos de alta iconicidad, adaptándose a usuarios con baja fluidez lingüística o disfluencia severa.
+                </div>
+                <div class="glossary-item" id="g-privacion">
+                    <span class="glossary-term">Privación Lingüística:</span> Condición severa de retraso lingüístico y cognitivo provocada por la falta de acceso a una lengua accesible y natural durante la ventana crítica del desarrollo en la primera infancia (Humphries et al., 2016).
+                </div>
+                <div class="glossary-item" id="g-reenunciacion">
+                    <span class="glossary-term">Re-enunciación:</span> Proceso de re-traducción o adaptación discursiva en tiempo real ejecutado en el aula o contexto de mediación (frecuentemente liderado por un intérprete sordo) para reconfigurar un mensaje formalizado en formas visuales de alta iconicidad y pertinencia cultural para usuarios con perfiles complejos.
+                </div>
+            </div>
+        </details>
     </div>
 
     <script>
@@ -212,6 +304,36 @@
             var seleccion = document.getElementById('perfilSordo').value;
             if (seleccion) {
                 document.getElementById(seleccion).style.display = 'block';
+            }
+        }
+
+        function irAlTermino(idTermino) {
+            // 1. Forzar apertura del componente <details> si está cerrado
+            var desglosable = document.getElementById('glossary-details');
+            if (!desglosable.hasAttribute('open')) {
+                desglosable.setAttribute('open', 'true');
+            }
+
+            // 2. Quitar resaltados previos de otros términos si existieran
+            var items = document.getElementsByClassName('glossary-item');
+            for (var i = 0; i < items.length; i++) {
+                items[i].classList.remove('highlight-term');
+            }
+
+            // 3. Obtener el elemento destino
+            var elementoDestino = document.getElementById(idTermino);
+            
+            if (elementoDestino) {
+                // 4. Desplazar la pantalla de forma fluida hacia el término
+                elementoDestino.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                
+                // 5. Aplicar la clase de resaltado visual temporal
+                elementoDestino.classList.add('highlight-term');
+                
+                // 6. Remover el resaltado después de 3 segundos para volver al estado original
+                setTimeout(function() {
+                    elementoDestino.classList.remove('highlight-term');
+                }, 3000);
             }
         }
     </script>
